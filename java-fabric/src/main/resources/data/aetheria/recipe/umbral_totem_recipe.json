@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RMR",
+    "TDT",
+    " S "
+  ],
+  "key": {
+    "R": "aetheria:runestone_block",
+    "M": "aetheria:mithril_block",
+    "T": "minecraft:stone",
+    "D": "minecraft:diamond",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:umbral_totem",
+    "count": 1
+  }
+}

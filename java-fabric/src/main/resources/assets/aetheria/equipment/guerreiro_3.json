@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "aetheria:guerreiro_3"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "aetheria:guerreiro_3"
+      }
+    ]
+  }
+}

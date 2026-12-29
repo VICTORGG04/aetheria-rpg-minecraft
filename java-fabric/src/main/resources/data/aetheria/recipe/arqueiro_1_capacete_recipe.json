@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:leather",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:arqueiro_1_capacete",
+    "count": 1
+  }
+}

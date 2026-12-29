@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:mithril_chestplate_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "M M",
+      "MMM",
+      "MMM"
+    ],
+    "key": {
+      "M": {
+        "item": "aetheria:mithril_ingot"
+      }
+    },
+    "result": {
+      "item": "aetheria:mithril_chestplate",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:mithril_ingot"
+      }
+    ]
+  }
+}

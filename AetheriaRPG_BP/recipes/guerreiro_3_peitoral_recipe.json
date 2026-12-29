@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "aetheria:guerreiro_3_peitoral_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "aetheria:guerreiro_2_peitoral"
+      },
+      {
+        "item": "minecraft:flint"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "aetheria:guerreiro_2_peitoral"
+      }
+    ],
+    "result": {
+      "item": "aetheria:guerreiro_3_peitoral",
+      "count": 1
+    }
+  }
+}

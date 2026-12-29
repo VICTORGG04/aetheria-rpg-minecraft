@@ -1,0 +1,34 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:ignis_greatsword",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "ignis_greatsword"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Espada Infernal de Ignis"
+      },
+      "minecraft:damage": {
+        "value": 19
+      },
+      "minecraft:durability": {
+        "max_durability": 3800
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 14
+      },
+      "minecraft:interact_button": "action.interact.aetheria_cast"
+    }
+  }
+}

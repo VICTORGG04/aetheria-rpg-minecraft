@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:ignis_battleaxe",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "ignis_battleaxe"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Machado Infernal de Ignis"
+      },
+      "minecraft:damage": {
+        "value": 21
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 4000
+      },
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 14
+      }
+    }
+  }
+}

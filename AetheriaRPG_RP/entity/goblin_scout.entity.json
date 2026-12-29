@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "aetheria:goblin_scout",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/goblin_scout"
+   },
+   "geometry": {
+    "default": "geometry.aetheria.goblin_scout"
+   },
+   "animations": {
+    "walk": "animation.aetheria.walk",
+    "attack": "animation.aetheria.attack"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     {
+      "attack": "variable.attack_time > 0.0"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "spawn_egg": {
+    "base_color": "#6fbf4a",
+    "overlay_color": "#7a4a21"
+   }
+  }
+ }
+}

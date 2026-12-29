@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:mago_1_calcas",
+    "minecraft:lapis_lazuli",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:mago_2_calcas",
+    "count": 1
+  }
+}

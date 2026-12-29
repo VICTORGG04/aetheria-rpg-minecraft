@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "R R"
+  ],
+  "key": {
+    "R": "aetheria:runestone_block"
+  },
+  "result": {
+    "id": "aetheria:runica_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "format_version": "1.1.0",
+  "aetheria:mithril_ore": {
+    "textures": "mithril_ore",
+    "carried_textures": "mithril_ore",
+    "sound": "stone"
+  },
+  "aetheria:mithril_block": {
+    "textures": "mithril_block",
+    "carried_textures": "mithril_block",
+    "sound": "metal"
+  },
+  "aetheria:runestone_block": {
+    "textures": "runestone_block",
+    "carried_textures": "runestone_block",
+    "sound": "stone"
+  },
+  "aetheria:aco_ore": {
+    "textures": "aco_ore",
+    "carried_textures": "aco_ore",
+    "sound": "stone"
+  },
+  "aetheria:ambar_ore": {
+    "textures": "ambar_ore",
+    "carried_textures": "ambar_ore",
+    "sound": "stone"
+  },
+  "aetheria:adamantita_ore": {
+    "textures": "adamantita_ore",
+    "carried_textures": "adamantita_ore",
+    "sound": "deepslate"
+  },
+  "aetheria:pyra_obsidian": {
+    "textures": "pyra_obsidian",
+    "carried_textures": "pyra_obsidian",
+    "sound": "stone"
+  },
+  "aetheria:ash_crust": {
+    "textures": "ash_crust",
+    "carried_textures": "ash_crust",
+    "sound": "gravel"
+  },
+  "aetheria:soul_magma_crystal": {
+    "textures": "soul_magma_crystal",
+    "carried_textures": "soul_magma_crystal",
+    "sound": "glass"
+  },
+  "aetheria:ignis_ore": {
+    "textures": "ignis_ore",
+    "carried_textures": "ignis_ore",
+    "sound": "netherrack"
+  },
+  "aetheria:aether_ore": {
+    "textures": "aether_ore",
+    "carried_textures": "aether_ore",
+    "sound": "stone"
+  },
+  "aetheria:aether_stone": {
+    "textures": "aether_stone",
+    "carried_textures": "aether_stone",
+    "sound": "stone"
+  },
+  "aetheria:aether_crystal_block": {
+    "textures": "aether_crystal_block",
+    "carried_textures": "aether_crystal_block",
+    "sound": "glass"
+  },
+  "aetheria:portal_core_block": {
+    "textures": "portal_core_block",
+    "carried_textures": "portal_core_block",
+    "sound": "stone"
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "resource_pack_name": "aetheria_rpg",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "mithril_sword": {
+      "textures": "textures/items/mithril_sword"
+    },
+    "runeblade": {
+      "textures": "textures/items/runeblade"
+    },
+    "mage_staff": {
+      "textures": "textures/items/mage_staff"
+    },
+    "twilight_bow": {
+      "textures": "textures/items/twilight_bow"
+    },
+    "mithril_helmet": {
+      "textures": "textures/items/mithril_helmet"
+    },
+    "mithril_chestplate": {
+      "textures": "textures/items/mithril_chestplate"
+    },
+    "mithril_boots": {
+      "textures": "textures/items/mithril_boots"
+    },
+    "mithril_ingot": {
+      "textures": "textures/items/mithril_ingot"
+    },
+    "mithril_nugget": {
+      "textures": "textures/items/mithril_nugget"
+    },
+    "raw_mithril": {
+      "textures": "textures/items/raw_mithril"
+    },
+    "rune_speed": {
+      "textures": "textures/items/rune_speed"
+    },
+    "rune_power": {
+      "textures": "textures/items/rune_power"
+    },
+    "rune_vitality": {
+      "textures": "textures/items/rune_vitality"
+    },
+    "rune_flame": {
+      "textures": "textures/items/rune_flame"
+    },
+    "class_scroll": {
+      "textures": "textures/items/class_scroll"
+    },
+    "ability_amulet": {
+      "textures": "textures/items/ability_amulet"
+    },
+    "performance_charm": {
+      "textures": "textures/items/performance_charm"
+    },
+    "aetheria_guide": {
+      "textures": "textures/items/aetheria_guide"
+    },
+    "ancestral_totem": {
+      "textures": "textures/items/ancestral_totem"
+    },
+    "umbral_totem": {
+      "textures": "textures/items/umbral_totem"
+    },
+    "companion_charm": {
+      "textures": "textures/items/companion_charm"
+    },
+    "varinha_simples": {
+      "textures": "textures/items/varinha_simples"
+    },
+    "aco_sword": {
+      "textures": "textures/items/aco_sword"
+    },
+    "lamina_do_abismo": {
+      "textures": "textures/items/lamina_do_abismo"
+    },
+    "animator_orb": {
+      "textures": "textures/items/animator_orb"
+    },
+    "aco_helmet": {
+      "textures": "textures/items/aco_helmet"
+    },
+    "aco_chestplate": {
+      "textures": "textures/items/aco_chestplate"
+    },
+    "aco_boots": {
+      "textures": "textures/items/aco_boots"
+    },
+    "runica_helmet": {
+      "textures": "textures/items/runica_helmet"
+    },
+    "runica_chestplate": {
+      "textures": "textures/items/runica_chestplate"
+    },
+    "runica_boots": {
+      "textures": "textures/items/runica_boots"
+    },
+    "elmo_do_abismo": {
+      "textures": "textures/items/elmo_do_abismo"
+    },
+    "manto_sombrio": {
+      "textures": "textures/items/manto_sombrio"
+    },
+    "aco_ingot": {
+      "textures": "textures/items/aco_ingot"
+    },
+    "raw_aco": {
+      "textures": "textures/items/raw_aco"
+    },
+    "adamantita_ingot": {
+      "textures": "textures/items/adamantita_ingot"
+    },
+    "raw_adamantita": {
+      "textures": "textures/items/raw_adamantita"
+    },
+    "ambar": {
+      "textures": "textures/items/ambar"
+    },
+    "adamantita_sword": {
+      "textures": "textures/items/adamantita_sword"
+    },
+    "adamantita_helmet": {
+      "textures": "textures/items/adamantita_helmet"
+    },
+    "adamantita_chestplate": {
+      "textures": "textures/items/adamantita_chestplate"
+    },
+    "adamantita_boots": {
+      "textures": "textures/items/adamantita_boots"
+    },
+    "machado_do_guerreiro": {
+      "textures": "textures/items/machado_do_guerreiro"
+    },
+    "martelo_do_paladino": {
+      "textures": "textures/items/martelo_do_paladino"
+    },
+    "punhal_carmesim": {
+      "textures": "textures/items/punhal_carmesim"
+    },
+    "adaga_do_assassino": {
+      "textures": "textures/items/adaga_do_assassino"
+    },
+    "cajado_sombrio": {
+      "textures": "textures/items/cajado_sombrio"
+    },
+    "lira_do_bardo": {
+      "textures": "textures/items/lira_do_bardo"
+    },
+    "aetheria_map": {
+      "textures": "textures/items/aetheria_map"
+    },
+    "rift_crystal": {
+      "textures": "textures/items/rift_crystal"
+    },
+    "eclipse_sigil": {
+      "textures": "textures/items/eclipse_sigil"
+    },
+    "runic_hammer": {
+      "textures": "textures/items/runic_hammer"
+    },
+    "celestial_blade": {
+      "textures": "textures/items/celestial_blade"
+    },
+    "aco_axe": {
+      "textures": "textures/items/aco_axe"
+    },
+    "mithril_axe": {
+      "textures": "textures/items/mithril_axe"
+    },
+    "adamantita_axe": {
+      "textures": "textures/items/adamantita_axe"
+    },
+    "ignis_battleaxe": {
+      "textures": "textures/items/ignis_battleaxe"
+    },
+    "backpack_leather": {
+      "textures": "textures/items/backpack_leather"
+    },
+    "backpack_iron": {
+      "textures": "textures/items/backpack_iron"
+    },
+    "backpack_gold": {
+      "textures": "textures/items/backpack_gold"
+    },
+    "backpack_diamond": {
+      "textures": "textures/items/backpack_diamond"
+    },
+    "backpack_netherite": {
+      "textures": "textures/items/backpack_netherite"
+    },
+    "guerreiro_1_capacete": {
+      "textures": "textures/items/guerreiro_1_capacete"
+    },
+    "guerreiro_1_peitoral": {
+      "textures": "textures/items/guerreiro_1_peitoral"
+    },
+    "guerreiro_1_calcas": {
+      "textures": "textures/items/guerreiro_1_calcas"
+    },
+    "guerreiro_1_botas": {
+      "textures": "textures/items/guerreiro_1_botas"
+    },
+    "guerreiro_1_arma": {
+      "textures": "textures/items/guerreiro_1_arma"
+    },
+    "guerreiro_2_capacete": {
+      "textures": "textures/items/guerreiro_2_capacete"
+    },
+    "guerreiro_2_peitoral": {
+      "textures": "textures/items/guerreiro_2_peitoral"
+    },
+    "guerreiro_2_calcas": {
+      "textures": "textures/items/guerreiro_2_calcas"
+    },
+    "guerreiro_2_botas": {
+      "textures": "textures/items/guerreiro_2_botas"
+    },
+    "guerreiro_2_arma": {
+      "textures": "textures/items/guerreiro_2_arma"
+    },
+    "guerreiro_3_capacete": {
+      "textures": "textures/items/guerreiro_3_capacete"
+    },
+    "guerreiro_3_peitoral": {
+      "textures": "textures/items/guerreiro_3_peitoral"
+    },
+    "guerreiro_3_calcas": {
+      "textures": "textures/items/guerreiro_3_calcas"
+    },
+    "guerreiro_3_botas": {
+      "textures": "textures/items/guerreiro_3_botas"
+    },
+    "guerreiro_3_arma": {
+      "textures": "textures/items/guerreiro_3_arma"
+    },
+    "bruxo_1_capacete": {
+      "textures": "textures/items/bruxo_1_capacete"
+    },
+    "bruxo_1_peitoral": {
+      "textures": "textures/items/bruxo_1_peitoral"
+    },
+    "bruxo_1_calcas": {
+      "textures": "textures/items/bruxo_1_calcas"
+    },
+    "bruxo_1_botas": {
+      "textures": "textures/items/bruxo_1_botas"
+    },
+    "bruxo_1_arma": {
+      "textures": "textures/items/bruxo_1_arma"
+    },
+    "bruxo_2_capacete": {
+      "textures": "textures/items/bruxo_2_capacete"
+    },
+    "bruxo_2_peitoral": {
+      "textures": "textures/items/bruxo_2_peitoral"
+    },
+    "bruxo_2_calcas": {
+      "textures": "textures/items/bruxo_2_calcas"
+    },
+    "bruxo_2_botas": {
+      "textures": "textures/items/bruxo_2_botas"
+    },
+    "bruxo_2_arma": {
+      "textures": "textures/items/bruxo_2_arma"
+    },
+    "bruxo_3_capacete": {
+      "textures": "textures/items/bruxo_3_capacete"
+    },
+    "bruxo_3_peitoral": {
+      "textures": "textures/items/bruxo_3_peitoral"
+    },
+    "bruxo_3_calcas": {
+      "textures": "textures/items/bruxo_3_calcas"
+    },
+    "bruxo_3_botas": {
+      "textures": "textures/items/bruxo_3_botas"
+    },
+    "bruxo_3_arma": {
+      "textures": "textures/items/bruxo_3_arma"
+    },
+    "mago_1_capacete": {
+      "textures": "textures/items/mago_1_capacete"
+    },
+    "mago_1_peitoral": {
+      "textures": "textures/items/mago_1_peitoral"
+    },
+    "mago_1_calcas": {
+      "textures": "textures/items/mago_1_calcas"
+    },
+    "mago_1_botas": {
+      "textures": "textures/items/mago_1_botas"
+    },
+    "mago_1_arma": {
+      "textures": "textures/items/mago_1_arma"
+    },
+    "mago_2_capacete": {
+      "textures": "textures/items/mago_2_capacete"
+    },
+    "mago_2_peitoral": {
+      "textures": "textures/items/mago_2_peitoral"
+    },
+    "mago_2_calcas": {
+      "textures": "textures/items/mago_2_calcas"
+    },
+    "mago_2_botas": {
+      "textures": "textures/items/mago_2_botas"
+    },
+    "mago_2_arma": {
+      "textures": "textures/items/mago_2_arma"
+    },
+    "mago_3_capacete": {
+      "textures": "textures/items/mago_3_capacete"
+    },
+    "mago_3_peitoral": {
+      "textures": "textures/items/mago_3_peitoral"
+    },
+    "mago_3_calcas": {
+      "textures": "textures/items/mago_3_calcas"
+    },
+    "mago_3_botas": {
+      "textures": "textures/items/mago_3_botas"
+    },
+    "mago_3_arma": {
+      "textures": "textures/items/mago_3_arma"
+    },
+    "paladino_1_capacete": {
+      "textures": "textures/items/paladino_1_capacete"
+    },
+    "paladino_1_peitoral": {
+      "textures": "textures/items/paladino_1_peitoral"
+    },
+    "paladino_1_calcas": {
+      "textures": "textures/items/paladino_1_calcas"
+    },
+    "paladino_1_botas": {
+      "textures": "textures/items/paladino_1_botas"
+    },
+    "paladino_1_arma": {
+      "textures": "textures/items/paladino_1_arma"
+    },
+    "paladino_2_capacete": {
+      "textures": "textures/items/paladino_2_capacete"
+    },
+    "paladino_2_peitoral": {
+      "textures": "textures/items/paladino_2_peitoral"
+    },
+    "paladino_2_calcas": {
+      "textures": "textures/items/paladino_2_calcas"
+    },
+    "paladino_2_botas": {
+      "textures": "textures/items/paladino_2_botas"
+    },
+    "paladino_2_arma": {
+      "textures": "textures/items/paladino_2_arma"
+    },
+    "paladino_3_capacete": {
+      "textures": "textures/items/paladino_3_capacete"
+    },
+    "paladino_3_peitoral": {
+      "textures": "textures/items/paladino_3_peitoral"
+    },
+    "paladino_3_calcas": {
+      "textures": "textures/items/paladino_3_calcas"
+    },
+    "paladino_3_botas": {
+      "textures": "textures/items/paladino_3_botas"
+    },
+    "paladino_3_arma": {
+      "textures": "textures/items/paladino_3_arma"
+    },
+    "vampiro_1_capacete": {
+      "textures": "textures/items/vampiro_1_capacete"
+    },
+    "vampiro_1_peitoral": {
+      "textures": "textures/items/vampiro_1_peitoral"
+    },
+    "vampiro_1_calcas": {
+      "textures": "textures/items/vampiro_1_calcas"
+    },
+    "vampiro_1_botas": {
+      "textures": "textures/items/vampiro_1_botas"
+    },
+    "vampiro_1_arma": {
+      "textures": "textures/items/vampiro_1_arma"
+    },
+    "vampiro_2_capacete": {
+      "textures": "textures/items/vampiro_2_capacete"
+    },
+    "vampiro_2_peitoral": {
+      "textures": "textures/items/vampiro_2_peitoral"
+    },
+    "vampiro_2_calcas": {
+      "textures": "textures/items/vampiro_2_calcas"
+    },
+    "vampiro_2_botas": {
+      "textures": "textures/items/vampiro_2_botas"
+    },
+    "vampiro_2_arma": {
+      "textures": "textures/items/vampiro_2_arma"
+    },
+    "vampiro_3_capacete": {
+      "textures": "textures/items/vampiro_3_capacete"
+    },
+    "vampiro_3_peitoral": {
+      "textures": "textures/items/vampiro_3_peitoral"
+    },
+    "vampiro_3_calcas": {
+      "textures": "textures/items/vampiro_3_calcas"
+    },
+    "vampiro_3_botas": {
+      "textures": "textures/items/vampiro_3_botas"
+    },
+    "vampiro_3_arma": {
+      "textures": "textures/items/vampiro_3_arma"
+    },
+    "bardo_1_capacete": {
+      "textures": "textures/items/bardo_1_capacete"
+    },
+    "bardo_1_peitoral": {
+      "textures": "textures/items/bardo_1_peitoral"
+    },
+    "bardo_1_calcas": {
+      "textures": "textures/items/bardo_1_calcas"
+    },
+    "bardo_1_botas": {
+      "textures": "textures/items/bardo_1_botas"
+    },
+    "bardo_1_arma": {
+      "textures": "textures/items/bardo_1_arma"
+    },
+    "bardo_2_capacete": {
+      "textures": "textures/items/bardo_2_capacete"
+    },
+    "bardo_2_peitoral": {
+      "textures": "textures/items/bardo_2_peitoral"
+    },
+    "bardo_2_calcas": {
+      "textures": "textures/items/bardo_2_calcas"
+    },
+    "bardo_2_botas": {
+      "textures": "textures/items/bardo_2_botas"
+    },
+    "bardo_2_arma": {
+      "textures": "textures/items/bardo_2_arma"
+    },
+    "bardo_3_capacete": {
+      "textures": "textures/items/bardo_3_capacete"
+    },
+    "bardo_3_peitoral": {
+      "textures": "textures/items/bardo_3_peitoral"
+    },
+    "bardo_3_calcas": {
+      "textures": "textures/items/bardo_3_calcas"
+    },
+    "bardo_3_botas": {
+      "textures": "textures/items/bardo_3_botas"
+    },
+    "bardo_3_arma": {
+      "textures": "textures/items/bardo_3_arma"
+    },
+    "arqueiro_1_capacete": {
+      "textures": "textures/items/arqueiro_1_capacete"
+    },
+    "arqueiro_1_peitoral": {
+      "textures": "textures/items/arqueiro_1_peitoral"
+    },
+    "arqueiro_1_calcas": {
+      "textures": "textures/items/arqueiro_1_calcas"
+    },
+    "arqueiro_1_botas": {
+      "textures": "textures/items/arqueiro_1_botas"
+    },
+    "arqueiro_1_arma": {
+      "textures": "textures/items/arqueiro_1_arma"
+    },
+    "arqueiro_2_capacete": {
+      "textures": "textures/items/arqueiro_2_capacete"
+    },
+    "arqueiro_2_peitoral": {
+      "textures": "textures/items/arqueiro_2_peitoral"
+    },
+    "arqueiro_2_calcas": {
+      "textures": "textures/items/arqueiro_2_calcas"
+    },
+    "arqueiro_2_botas": {
+      "textures": "textures/items/arqueiro_2_botas"
+    },
+    "arqueiro_2_arma": {
+      "textures": "textures/items/arqueiro_2_arma"
+    },
+    "arqueiro_3_capacete": {
+      "textures": "textures/items/arqueiro_3_capacete"
+    },
+    "arqueiro_3_peitoral": {
+      "textures": "textures/items/arqueiro_3_peitoral"
+    },
+    "arqueiro_3_calcas": {
+      "textures": "textures/items/arqueiro_3_calcas"
+    },
+    "arqueiro_3_botas": {
+      "textures": "textures/items/arqueiro_3_botas"
+    },
+    "arqueiro_3_arma": {
+      "textures": "textures/items/arqueiro_3_arma"
+    },
+    "assassino_1_capacete": {
+      "textures": "textures/items/assassino_1_capacete"
+    },
+    "assassino_1_peitoral": {
+      "textures": "textures/items/assassino_1_peitoral"
+    },
+    "assassino_1_calcas": {
+      "textures": "textures/items/assassino_1_calcas"
+    },
+    "assassino_1_botas": {
+      "textures": "textures/items/assassino_1_botas"
+    },
+    "assassino_1_arma": {
+      "textures": "textures/items/assassino_1_arma"
+    },
+    "assassino_2_capacete": {
+      "textures": "textures/items/assassino_2_capacete"
+    },
+    "assassino_2_peitoral": {
+      "textures": "textures/items/assassino_2_peitoral"
+    },
+    "assassino_2_calcas": {
+      "textures": "textures/items/assassino_2_calcas"
+    },
+    "assassino_2_botas": {
+      "textures": "textures/items/assassino_2_botas"
+    },
+    "assassino_2_arma": {
+      "textures": "textures/items/assassino_2_arma"
+    },
+    "assassino_3_capacete": {
+      "textures": "textures/items/assassino_3_capacete"
+    },
+    "assassino_3_peitoral": {
+      "textures": "textures/items/assassino_3_peitoral"
+    },
+    "assassino_3_calcas": {
+      "textures": "textures/items/assassino_3_calcas"
+    },
+    "assassino_3_botas": {
+      "textures": "textures/items/assassino_3_botas"
+    },
+    "assassino_3_arma": {
+      "textures": "textures/items/assassino_3_arma"
+    },
+    "dimensional_compass": {
+      "textures": "textures/items/dimensional_compass"
+    },
+    "ignis_shard": {
+      "textures": "textures/items/ignis_shard"
+    },
+    "ignis_ingot": {
+      "textures": "textures/items/ignis_ingot"
+    },
+    "ignis_greatsword": {
+      "textures": "textures/items/ignis_greatsword"
+    },
+    "aether_essence": {
+      "textures": "textures/items/aether_essence"
+    },
+    "aether_lance": {
+      "textures": "textures/items/aether_lance"
+    },
+    "aether_wings_chestplate": {
+      "textures": "textures/items/aether_wings_chestplate"
+    },
+    "quick_cast_1": {
+      "textures": "textures/items/quick_cast_1"
+    },
+    "quick_cast_2": {
+      "textures": "textures/items/quick_cast_2"
+    }
+  }
+}

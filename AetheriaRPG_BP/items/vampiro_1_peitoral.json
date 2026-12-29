@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:vampiro_1_peitoral",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "vampiro_1_peitoral"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Traje do Neófito (Vampiro)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 400
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest",
+        "protection": 3
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_torso",
+        "value": 14
+      }
+    }
+  }
+}

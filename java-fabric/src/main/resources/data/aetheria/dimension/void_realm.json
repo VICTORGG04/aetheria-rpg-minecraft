@@ -1,0 +1,11 @@
+{
+  "type": "aetheria:void_realm",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "aetheria:void_abyss"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:shadow_queen",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/shadow_queen"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.shadow_queen"
+      },
+      "animations": {
+        "idle": "animation.aetheria.shadow_queen.idle",
+        "move": "animation.aetheria.shadow_queen.move",
+        "attack": "animation.aetheria.shadow_queen.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "move": "query.modified_move_speed > 0.02"
+          },
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#2a1245",
+        "overlay_color": "#9b3df0"
+      }
+    }
+  }
+}

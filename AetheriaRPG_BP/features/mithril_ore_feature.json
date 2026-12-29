@@ -1,0 +1,18 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:mithril_ore_feature"
+    },
+    "count": 7,
+    "places_block": "aetheria:mithril_ore",
+    "may_replace": [
+      {
+        "name": "minecraft:stone"
+      },
+      {
+        "name": "minecraft:deepslate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:aco_ore_feature"
+    },
+    "count": 9,
+    "places_block": "aetheria:aco_ore",
+    "may_replace": [
+      {
+        "name": "minecraft:stone"
+      },
+      {
+        "name": "minecraft:deepslate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "aetheria:raw_aco",
+  "result": {
+    "id": "aetheria:aco_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

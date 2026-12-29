@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:guerreiro_1_peitoral",
+    "minecraft:flint",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:guerreiro_2_peitoral",
+    "count": 1
+  }
+}

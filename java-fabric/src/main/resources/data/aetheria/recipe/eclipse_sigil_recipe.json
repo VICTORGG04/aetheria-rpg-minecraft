@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RZR",
+    "ZUZ",
+    " R "
+  ],
+  "key": {
+    "R": "aetheria:runestone_block",
+    "Z": "aetheria:adamantita_ingot",
+    "U": "aetheria:umbral_totem"
+  },
+  "result": {
+    "id": "aetheria:eclipse_sigil",
+    "count": 1
+  }
+}

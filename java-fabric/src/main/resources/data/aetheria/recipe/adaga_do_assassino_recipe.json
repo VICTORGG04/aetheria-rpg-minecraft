@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MM",
+    " S"
+  ],
+  "key": {
+    "M": "aetheria:mithril_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:adaga_do_assassino",
+    "count": 1
+  }
+}

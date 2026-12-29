@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "aetheria:guerreiro_1_capacete_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:flint"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:flint"
+      }
+    ],
+    "result": {
+      "item": "aetheria:guerreiro_1_capacete",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:vampiro_1_peitoral",
+    "minecraft:redstone",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:vampiro_2_peitoral",
+    "count": 1
+  }
+}

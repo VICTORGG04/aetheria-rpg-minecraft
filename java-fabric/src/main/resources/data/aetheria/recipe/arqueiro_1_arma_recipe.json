@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:feather",
+    "minecraft:stick",
+    "minecraft:leather",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:arqueiro_1_arma",
+    "count": 1
+  }
+}

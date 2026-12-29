@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "aetheria:bruxo_3_calcas_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "aetheria:bruxo_2_calcas"
+      },
+      {
+        "item": "minecraft:spider_eye"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "aetheria:bruxo_2_calcas"
+      }
+    ],
+    "result": {
+      "item": "aetheria:bruxo_3_calcas",
+      "count": 1
+    }
+  }
+}

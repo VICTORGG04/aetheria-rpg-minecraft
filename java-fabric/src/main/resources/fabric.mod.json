@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "aetheria",
+  "version": "${version}",
+  "name": "Aetheria RPG",
+  "description": "Port Java Edition (Fabric 1.21.4) do Aetheria RPG v4.0.0: 8 classes, 4 bosses 3D não-humanoides, 19 itens 3D, Umbra Pyra, Éter Celeste, Abismo Estelar e Quick-Cast.",
+  "authors": [
+    "Aetheria RPG"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/aetheria/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aetheria.AetheriaMod"
+    ],
+    "client": [
+      "com.aetheria.client.AetheriaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "playeranimator": "*",
+    "sodium": "*",
+    "particle_effects": "*",
+    "damagetint": "*"
+  }
+}

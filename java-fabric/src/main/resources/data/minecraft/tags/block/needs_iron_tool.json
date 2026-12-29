@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "aetheria:aco_ore",
+    "aetheria:ash_crust",
+    "aetheria:aether_crystal_block",
+    "aetheria:aether_stone",
+    "aetheria:ambar_ore",
+    "aetheria:mithril_block",
+    "aetheria:mithril_ore",
+    "aetheria:runestone_block",
+    "aetheria:soul_magma_crystal"
+  ]
+}

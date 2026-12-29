@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:umbral_totem_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "RMR",
+      "TDT",
+      " S "
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      },
+      "M": {
+        "item": "aetheria:mithril_block"
+      },
+      "T": {
+        "item": "minecraft:stone"
+      },
+      "D": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "result": {
+      "item": "aetheria:umbral_totem",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ]
+  }
+}

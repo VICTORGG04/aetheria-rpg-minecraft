@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": "aetheria:mithril_ingot"
+  },
+  "result": {
+    "id": "aetheria:mithril_helmet",
+    "count": 1
+  }
+}

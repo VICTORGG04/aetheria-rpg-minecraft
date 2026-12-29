@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:aco_helmet_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "NNN",
+      "N N"
+    ],
+    "key": {
+      "N": {
+        "item": "aetheria:aco_ingot"
+      }
+    },
+    "result": {
+      "item": "aetheria:aco_helmet",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aco_ingot"
+      }
+    ]
+  }
+}

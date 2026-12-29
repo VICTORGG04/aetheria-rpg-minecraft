@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:ignis_overlord",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/ignis_overlord"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.ignis_overlord"
+      },
+      "animations": {
+        "idle": "animation.aetheria.ignis_overlord.idle",
+        "move": "animation.aetheria.ignis_overlord.move",
+        "attack": "animation.aetheria.ignis_overlord.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "move": "query.modified_move_speed > 0.02"
+          },
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#240908",
+        "overlay_color": "#ffae19"
+      }
+    }
+  }
+}

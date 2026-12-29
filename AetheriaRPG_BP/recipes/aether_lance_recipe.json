@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:aether_lance_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " E ",
+      " I ",
+      " S "
+    ],
+    "key": {
+      "E": {
+        "item": "aetheria:aether_essence"
+      },
+      "I": {
+        "item": "aetheria:ignis_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aether_essence"
+      }
+    ],
+    "result": {
+      "item": "aetheria:aether_lance",
+      "count": 1
+    }
+  }
+}

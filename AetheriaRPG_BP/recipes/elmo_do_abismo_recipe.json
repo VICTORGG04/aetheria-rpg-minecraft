@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:elmo_do_abismo_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "RRR",
+      "R R"
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      }
+    },
+    "result": {
+      "item": "aetheria:elmo_do_abismo",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ]
+  }
+}

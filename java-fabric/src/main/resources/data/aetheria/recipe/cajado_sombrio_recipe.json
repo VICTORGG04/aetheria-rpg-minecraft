@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " G ",
+    " G "
+  ],
+  "key": {
+    "A": "aetheria:aco_ingot",
+    "G": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:cajado_sombrio",
+    "count": 1
+  }
+}

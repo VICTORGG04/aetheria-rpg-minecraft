@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GAG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "A": "aetheria:ambar"
+  },
+  "result": {
+    "id": "aetheria:lira_do_bardo",
+    "count": 1
+  }
+}

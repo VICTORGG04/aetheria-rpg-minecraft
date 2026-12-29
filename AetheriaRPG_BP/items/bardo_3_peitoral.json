@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:bardo_3_peitoral",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "bardo_3_peitoral"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Traje do Lenda Viva (Bardo)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 2200
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest",
+        "protection": 9
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_torso",
+        "value": 14
+      }
+    }
+  }
+}

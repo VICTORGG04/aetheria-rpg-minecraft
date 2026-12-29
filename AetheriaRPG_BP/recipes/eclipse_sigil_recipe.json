@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:eclipse_sigil_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "RZR",
+      "ZUZ",
+      " R "
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      },
+      "Z": {
+        "item": "aetheria:adamantita_ingot"
+      },
+      "U": {
+        "item": "aetheria:umbral_totem"
+      }
+    },
+    "result": {
+      "item": "aetheria:eclipse_sigil",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ]
+  }
+}

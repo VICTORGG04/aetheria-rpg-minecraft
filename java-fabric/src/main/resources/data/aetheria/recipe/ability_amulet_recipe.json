@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "GNG"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:emerald"
+  },
+  "result": {
+    "id": "aetheria:ability_amulet",
+    "count": 1
+  }
+}

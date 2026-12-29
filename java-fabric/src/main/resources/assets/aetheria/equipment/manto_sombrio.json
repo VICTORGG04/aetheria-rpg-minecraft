@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "aetheria:manto_sombrio"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "aetheria:manto_sombrio"
+      }
+    ]
+  }
+}

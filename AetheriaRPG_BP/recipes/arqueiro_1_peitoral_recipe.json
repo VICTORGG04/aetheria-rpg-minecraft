@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "aetheria:arqueiro_1_peitoral_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:feather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      },
+      {
+        "item": "minecraft:leather"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:feather"
+      }
+    ],
+    "result": {
+      "item": "aetheria:arqueiro_1_peitoral",
+      "count": 1
+    }
+  }
+}

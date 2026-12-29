@@ -1,0 +1,24 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:ash_crust_feature"
+    },
+    "count": 20,
+    "places_block": "aetheria:ash_crust",
+    "may_replace": [
+      {
+        "name": "minecraft:netherrack"
+      },
+      {
+        "name": "minecraft:soul_sand"
+      },
+      {
+        "name": "minecraft:soul_soil"
+      },
+      {
+        "name": "minecraft:basalt"
+      }
+    ]
+  }
+}

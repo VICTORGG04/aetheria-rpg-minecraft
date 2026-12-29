@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    " I ",
+    " S "
+  ],
+  "key": {
+    "E": "aetheria:aether_essence",
+    "I": "aetheria:ignis_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:aether_lance",
+    "count": 1
+  }
+}

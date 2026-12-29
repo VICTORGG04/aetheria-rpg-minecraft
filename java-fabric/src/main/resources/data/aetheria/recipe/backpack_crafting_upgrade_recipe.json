@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "ITI",
+    " C "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "T": "minecraft:crafting_table",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "aetheria:backpack_crafting_upgrade",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "aetheria:ignis_ore",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "ignis_ore",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 4.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 9
+      },
+      "minecraft:loot": "loot_tables/blocks/ignis_ore.json",
+      "minecraft:light_emission": 9,
+      "minecraft:map_color": "#a32a18",
+      "minecraft:display_name": "tile.aetheria:ignis_ore.name"
+    }
+  }
+}

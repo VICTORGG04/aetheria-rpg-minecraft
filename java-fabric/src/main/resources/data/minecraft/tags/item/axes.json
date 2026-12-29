@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "aetheria:guerreiro_1_arma",
+    "aetheria:guerreiro_2_arma",
+    "aetheria:guerreiro_3_arma",
+    "aetheria:machado_do_guerreiro",
+    "aetheria:aco_axe",
+    "aetheria:mithril_axe",
+    "aetheria:adamantita_axe",
+    "aetheria:ignis_battleaxe"
+  ]
+}

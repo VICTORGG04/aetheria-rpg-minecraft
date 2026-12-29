@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:gold_ingot",
+    "minecraft:stick",
+    "minecraft:leather",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:paladino_1_arma",
+    "count": 1
+  }
+}

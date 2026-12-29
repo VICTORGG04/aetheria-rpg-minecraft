@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:bardo_2_arma",
+    "minecraft:copper_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:bardo_3_arma",
+    "count": 1
+  }
+}

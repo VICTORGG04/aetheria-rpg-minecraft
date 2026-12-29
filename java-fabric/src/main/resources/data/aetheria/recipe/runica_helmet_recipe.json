@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "R R"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "R": "aetheria:runestone_block"
+  },
+  "result": {
+    "id": "aetheria:runica_helmet",
+    "count": 1
+  }
+}

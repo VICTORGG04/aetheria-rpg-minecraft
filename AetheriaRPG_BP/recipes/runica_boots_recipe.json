@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:runica_boots_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "R R",
+      "R R"
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      }
+    },
+    "result": {
+      "item": "aetheria:runica_boots",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ]
+  }
+}

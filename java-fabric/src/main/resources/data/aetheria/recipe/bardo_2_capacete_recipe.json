@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:bardo_1_capacete",
+    "minecraft:copper_ingot",
+    "aetheria:mithril_ingot",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:bardo_2_capacete",
+    "count": 1
+  }
+}

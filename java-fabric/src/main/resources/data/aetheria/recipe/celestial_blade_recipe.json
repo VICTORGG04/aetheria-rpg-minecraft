@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " Z ",
+    "ZEZ",
+    " L "
+  ],
+  "key": {
+    "Z": "aetheria:adamantita_ingot",
+    "E": "aetheria:eclipse_sigil",
+    "L": "aetheria:lamina_do_abismo"
+  },
+  "result": {
+    "id": "aetheria:celestial_blade",
+    "count": 1
+  }
+}

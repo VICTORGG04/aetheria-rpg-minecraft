@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:adamantita_helmet",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "adamantita_helmet"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Elmo de Adamantita"
+      },
+      "minecraft:durability": {
+        "max_durability": 2200
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_head",
+        "value": 14
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.head",
+        "protection": 6
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

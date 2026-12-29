@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:mithril_helmet_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "MMM",
+      "M M"
+    ],
+    "key": {
+      "M": {
+        "item": "aetheria:mithril_ingot"
+      }
+    },
+    "result": {
+      "item": "aetheria:mithril_helmet",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:mithril_ingot"
+      }
+    ]
+  }
+}

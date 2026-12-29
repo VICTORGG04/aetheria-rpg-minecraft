@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:guerreiro_2_arma",
+    "minecraft:flint",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:guerreiro_3_arma",
+    "count": 1
+  }
+}

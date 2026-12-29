@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "AGA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:green_dye"
+  },
+  "result": {
+    "id": "aetheria:rune_vitality",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DBD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "aetheria:backpack_gold"
+  },
+  "result": {
+    "id": "aetheria:backpack_diamond",
+    "count": 1
+  }
+}

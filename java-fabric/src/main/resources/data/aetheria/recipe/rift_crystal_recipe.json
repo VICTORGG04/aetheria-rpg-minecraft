@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "MDM",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "M": "aetheria:mithril_ingot",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "aetheria:rift_crystal",
+    "count": 1
+  }
+}

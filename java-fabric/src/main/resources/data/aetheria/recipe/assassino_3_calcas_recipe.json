@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:assassino_2_calcas",
+    "minecraft:string",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:assassino_3_calcas",
+    "count": 1
+  }
+}

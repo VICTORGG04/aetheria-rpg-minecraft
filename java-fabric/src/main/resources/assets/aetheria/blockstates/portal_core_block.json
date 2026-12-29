@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "aetheria:block/portal_core_block"
+    }
+  }
+}

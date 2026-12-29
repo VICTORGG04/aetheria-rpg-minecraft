@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:ignis_battleaxe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "II",
+      "IB",
+      " B"
+    ],
+    "key": {
+      "I": {
+        "item": "aetheria:ignis_ingot"
+      },
+      "B": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "result": {
+      "item": "aetheria:ignis_battleaxe",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:ignis_ingot"
+      }
+    ]
+  }
+}

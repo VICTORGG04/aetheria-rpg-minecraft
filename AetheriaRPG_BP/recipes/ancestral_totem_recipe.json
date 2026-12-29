@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:ancestral_totem_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "RTR",
+      "TMT",
+      " S "
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      },
+      "T": {
+        "item": "minecraft:stone"
+      },
+      "M": {
+        "item": "aetheria:mithril_block"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:ancestral_totem",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ]
+  }
+}

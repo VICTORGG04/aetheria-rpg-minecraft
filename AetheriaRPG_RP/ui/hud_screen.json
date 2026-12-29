@@ -1,0 +1,268 @@
+{
+  "namespace": "hud",
+  "aetheria_hud_label": {
+    "type": "label",
+    "text": "$actionbar_text",
+    "shadow": true,
+    "localize": false,
+    "text_alignment": "left",
+    "font_scale_factor": 0.88,
+    "layer": 21,
+    "anchor_from": "center",
+    "anchor_to": "center"
+  },
+  "aetheria_hud_card": {
+    "type": "image",
+    "texture": "textures/ui/aetheria_hud_frame",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [
+      42,
+      38
+    ],
+    "size": [
+      "100%c + 14px",
+      "100%c + 10px"
+    ],
+    "layer": 20,
+    "$atext": "$actionbar_text",
+    "visible": "(not (($atext - 'AETHERIA') = $atext))",
+    "controls": [
+      {
+        "aetheria_hud_label@hud.aetheria_hud_label": {}
+      }
+    ]
+  },
+  "aetheria_hud_factory": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "factory": {
+      "name": "hud_actionbar_text_factory",
+      "control_ids": {
+        "hud_actionbar_text": "aetheria_hud_card@hud.aetheria_hud_card"
+      }
+    }
+  },
+  "aetheria_qcast_button_base@common.button": {
+    "size": [
+      35,
+      35
+    ],
+    "layer": 45,
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "focus_enabled": false,
+    "consume_event": true,
+    "sound_name": "random.click",
+    "sound_volume": 0.45,
+    "sound_pitch": 1.15,
+    "default_control": "default",
+    "hover_control": "hover",
+    "pressed_control": "pressed",
+    "collection_name": "hotbar_items",
+    "collection_index": "$qcast_slot_index",
+    "bindings": [
+      {
+        "binding_type": "collection_details",
+        "binding_collection_name": "hotbar_items"
+      }
+    ],
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.hotbar_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_secondary_select",
+        "to_button_id": "button.hotbar_select",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "default": {
+          "type": "image",
+          "texture": "$qcast_default_texture",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "badge_label": {
+                "type": "label",
+                "text": "$qcast_badge",
+                "color": "$qcast_text_color",
+                "shadow": true,
+                "localize": false,
+                "font_size": "normal",
+                "font_scale_factor": 0.7,
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  -3
+                ],
+                "layer": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "hover": {
+          "type": "image",
+          "texture": "$qcast_hover_texture",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "badge_label": {
+                "type": "label",
+                "text": "$qcast_badge",
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "shadow": true,
+                "localize": false,
+                "font_size": "normal",
+                "font_scale_factor": 0.72,
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  -3
+                ],
+                "layer": 2
+              }
+            }
+          ]
+        }
+      },
+      {
+        "pressed": {
+          "type": "image",
+          "texture": "$qcast_pressed_texture",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "badge_label": {
+                "type": "label",
+                "text": "$qcast_badge",
+                "color": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "shadow": true,
+                "localize": false,
+                "font_size": "normal",
+                "font_scale_factor": 0.68,
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [
+                  0,
+                  -2
+                ],
+                "layer": 2
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "aetheria_qcast1_button@hud.aetheria_qcast_button_base": {
+    "$qcast_slot_index": 8,
+    "$qcast_default_texture": "textures/ui/aetheria_qcast1",
+    "$qcast_hover_texture": "textures/ui/aetheria_qcast1_hover",
+    "$qcast_pressed_texture": "textures/ui/aetheria_qcast1_pressed",
+    "$qcast_badge": "⚡1",
+    "$qcast_text_color": [
+      1.0,
+      0.92,
+      0.48
+    ],
+    "offset": [
+      -8,
+      -8
+    ]
+  },
+  "aetheria_qcast2_button@hud.aetheria_qcast_button_base": {
+    "$qcast_slot_index": 7,
+    "$qcast_default_texture": "textures/ui/aetheria_qcast2",
+    "$qcast_hover_texture": "textures/ui/aetheria_qcast2_hover",
+    "$qcast_pressed_texture": "textures/ui/aetheria_qcast2_pressed",
+    "$qcast_badge": "⚡2",
+    "$qcast_text_color": [
+      0.92,
+      0.74,
+      1.0
+    ],
+    "offset": [
+      -8,
+      -49
+    ]
+  },
+  "aetheria_qcast_bar": {
+    "type": "panel",
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "offset": [
+      0,
+      0
+    ],
+    "size": [
+      51,
+      92
+    ],
+    "layer": 45,
+    "collection_name": "hotbar_items",
+    "controls": [
+      {
+        "aetheria_qcast2_button@hud.aetheria_qcast2_button": {}
+      },
+      {
+        "aetheria_qcast1_button@hud.aetheria_qcast1_button": {}
+      }
+    ]
+  },
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "aetheria_hud_factory@hud.aetheria_hud_factory": {}
+          },
+          {
+            "aetheria_qcast_bar@hud.aetheria_qcast_bar": {}
+          }
+        ]
+      }
+    ]
+  },
+  "hud_actionbar_text": {
+    "$atext": "$actionbar_text",
+    "visible": "(($atext - 'AETHERIA') = $atext)",
+    "offset": [
+      0,
+      "50%-80px"
+    ]
+  }
+}

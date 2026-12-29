@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:bruxo_1_capacete",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "bruxo_1_capacete"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Chapéu de Bruxo do Iniciado (Bruxo)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 400
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.head",
+        "protection": 1
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_head",
+        "value": 14
+      }
+    }
+  }
+}

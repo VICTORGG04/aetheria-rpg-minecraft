@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    " R ",
+    " S "
+  ],
+  "key": {
+    "R": "aetheria:rune_flame",
+    "S": "aetheria:mithril_sword"
+  },
+  "result": {
+    "id": "aetheria:runeblade",
+    "count": 1
+  }
+}

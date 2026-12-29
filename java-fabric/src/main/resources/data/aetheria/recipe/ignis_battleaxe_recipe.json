@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IBI",
+    " B "
+  ],
+  "key": {
+    "I": "aetheria:ignis_ingot",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "aetheria:ignis_battleaxe",
+    "count": 1
+  }
+}

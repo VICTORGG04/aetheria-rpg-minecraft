@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:runeblade_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " R ",
+      " R ",
+      " S "
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:rune_flame"
+      },
+      "S": {
+        "item": "aetheria:mithril_sword"
+      }
+    },
+    "result": {
+      "item": "aetheria:runeblade",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:rune_flame"
+      }
+    ]
+  }
+}

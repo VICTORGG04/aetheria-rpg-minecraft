@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:ignis_ore_feature"
+    },
+    "count": 9,
+    "places_block": "aetheria:ignis_ore",
+    "may_replace": [
+      {
+        "name": "minecraft:netherrack"
+      },
+      {
+        "name": "minecraft:blackstone"
+      },
+      {
+        "name": "minecraft:basalt"
+      }
+    ]
+  }
+}

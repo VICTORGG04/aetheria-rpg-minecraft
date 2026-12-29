@@ -1,0 +1,18 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:ambar_ore_feature"
+    },
+    "count": 5,
+    "places_block": "aetheria:ambar_ore",
+    "may_replace": [
+      {
+        "name": "minecraft:stone"
+      },
+      {
+        "name": "minecraft:deepslate"
+      }
+    ]
+  }
+}

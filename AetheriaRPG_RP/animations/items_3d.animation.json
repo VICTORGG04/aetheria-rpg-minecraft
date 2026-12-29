@@ -1,0 +1,83 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aetheria.item_3d.first_person": {
+      "loop": true,
+      "bones": {
+        "item_root": {
+          "rotation": [
+            65.0,
+            -10.0,
+            -15.0
+          ],
+          "position": [
+            2.5,
+            4.0,
+            -4.5
+          ],
+          "scale": 0.72
+        }
+      }
+    },
+    "animation.aetheria.item_3d.third_person": {
+      "loop": true,
+      "bones": {
+        "item_root": {
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "position": [
+            0.0,
+            1.5,
+            -1.5
+          ],
+          "scale": 0.88
+        }
+      }
+    },
+    "animation.aetheria.item_3d.crystal_spin": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "crystal_core": {
+          "rotation": {
+            "0.0": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "1.2": [
+              0.0,
+              180.0,
+              0.0
+            ],
+            "2.4": [
+              0.0,
+              360.0,
+              0.0
+            ]
+          },
+          "position": {
+            "0.0": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "1.2": [
+              0.0,
+              0.45,
+              0.0
+            ],
+            "2.4": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

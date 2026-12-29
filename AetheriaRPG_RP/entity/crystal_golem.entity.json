@@ -1,0 +1,38 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "aetheria:crystal_golem",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/crystal_golem"
+   },
+   "geometry": {
+    "default": "geometry.aetheria.crystal_golem"
+   },
+   "animations": {
+    "walk": "animation.aetheria.walk",
+    "attack": "animation.aetheria.attack"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "walk": "query.modified_move_speed > 0.02"
+     },
+     {
+      "attack": "variable.attack_time > 0.0"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "spawn_egg": {
+    "base_color": "#8d9aa5",
+    "overlay_color": "#4dd0e1"
+   }
+  }
+ }
+}

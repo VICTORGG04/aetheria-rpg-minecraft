@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MM ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "aetheria:mithril_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:punhal_carmesim",
+    "count": 1
+  }
+}

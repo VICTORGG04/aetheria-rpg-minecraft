@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "aetheria:adamantita_ore",
+    "aetheria:aether_ore",
+    "aetheria:ignis_ore",
+    "aetheria:portal_core_block",
+    "aetheria:pyra_obsidian"
+  ]
+}

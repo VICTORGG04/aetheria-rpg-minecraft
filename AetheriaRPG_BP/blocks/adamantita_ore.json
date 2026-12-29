@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "aetheria:adamantita_ore",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "adamantita_ore",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:loot": "loot_tables/blocks/adamantita_ore.json",
+      "minecraft:light_emission": 4,
+      "minecraft:map_color": "#7fd8f7",
+      "minecraft:display_name": "tile.aetheria:adamantita_ore.name"
+    }
+  }
+}

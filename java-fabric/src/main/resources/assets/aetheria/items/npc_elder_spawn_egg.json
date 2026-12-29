@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "aetheria:item/npc_elder_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15527921
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      }
+    ]
+  }
+}

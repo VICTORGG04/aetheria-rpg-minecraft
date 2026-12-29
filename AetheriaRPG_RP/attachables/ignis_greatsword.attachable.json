@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "aetheria:ignis_greatsword",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/items/ignis_greatsword",
+        "enchanted": "textures/misc/enchanted_actor_glint"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.item_ignis_greatsword"
+      },
+      "animations": {
+        "first_person": "animation.aetheria.item_3d.first_person",
+        "third_person": "animation.aetheria.item_3d.third_person",
+        "crystal_spin": "animation.aetheria.item_3d.crystal_spin"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "first_person": "c.is_first_person == 1.0"
+          },
+          {
+            "third_person": "c.is_first_person == 0.0"
+          },
+          "crystal_spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.item_default"
+      ]
+    }
+  }
+}

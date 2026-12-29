@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:dimensional_compass",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "dimensional_compass"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Orbe dos Reinos"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:interact_button": "action.interact.aetheria_portal"
+    }
+  }
+}

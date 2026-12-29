@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:ancient_golem",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/ancient_golem"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.ancient_golem"
+      },
+      "animations": {
+        "idle": "animation.aetheria.ancient_golem.idle",
+        "move": "animation.aetheria.ancient_golem.move",
+        "attack": "animation.aetheria.ancient_golem.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "move": "query.modified_move_speed > 0.02"
+          },
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#6b7a86",
+        "overlay_color": "#ffc107"
+      }
+    }
+  }
+}

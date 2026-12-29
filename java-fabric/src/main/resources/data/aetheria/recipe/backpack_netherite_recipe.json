@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "NBN",
+    " O "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "O": "minecraft:obsidian",
+    "B": "aetheria:backpack_diamond"
+  },
+  "result": {
+    "id": "aetheria:backpack_netherite",
+    "count": 1
+  }
+}

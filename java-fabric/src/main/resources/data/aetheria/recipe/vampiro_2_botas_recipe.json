@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:vampiro_1_botas",
+    "minecraft:redstone",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:vampiro_2_botas",
+    "count": 1
+  }
+}

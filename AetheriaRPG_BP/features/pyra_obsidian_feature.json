@@ -1,0 +1,21 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "aetheria:pyra_obsidian_feature"
+    },
+    "count": 15,
+    "places_block": "aetheria:pyra_obsidian",
+    "may_replace": [
+      {
+        "name": "minecraft:netherrack"
+      },
+      {
+        "name": "minecraft:blackstone"
+      },
+      {
+        "name": "minecraft:basalt"
+      }
+    ]
+  }
+}

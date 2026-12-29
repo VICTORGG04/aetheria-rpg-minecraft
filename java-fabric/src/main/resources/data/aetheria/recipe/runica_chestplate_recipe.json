@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "AMA",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "M": "aetheria:mithril_ingot"
+  },
+  "result": {
+    "id": "aetheria:runica_chestplate",
+    "count": 1
+  }
+}

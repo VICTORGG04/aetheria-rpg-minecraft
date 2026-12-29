@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:lapis_lazuli",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:mago_1_botas",
+    "count": 1
+  }
+}

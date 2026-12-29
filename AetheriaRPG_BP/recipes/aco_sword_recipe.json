@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:aco_sword_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " N ",
+      " N ",
+      " S "
+    ],
+    "key": {
+      "N": {
+        "item": "aetheria:aco_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:aco_sword",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aco_ingot"
+      }
+    ]
+  }
+}

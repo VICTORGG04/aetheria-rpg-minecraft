@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "aetheria:aether_crystal_block",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "aether_crystal_block",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10
+      },
+      "minecraft:loot": "loot_tables/blocks/aether_crystal_block.json",
+      "minecraft:light_emission": 12,
+      "minecraft:map_color": "#4ef2ff",
+      "minecraft:display_name": "tile.aetheria:aether_crystal_block.name"
+    }
+  }
+}

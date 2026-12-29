@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "aetheria:aether_stone",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "aether_stone",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 8
+      },
+      "minecraft:loot": "loot_tables/blocks/aether_stone.json",
+      "minecraft:light_emission": 2,
+      "minecraft:map_color": "#b9cfe3",
+      "minecraft:display_name": "tile.aetheria:aether_stone.name"
+    }
+  }
+}

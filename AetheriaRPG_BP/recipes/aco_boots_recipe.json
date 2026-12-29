@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:aco_boots_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "N N",
+      "N N"
+    ],
+    "key": {
+      "N": {
+        "item": "aetheria:aco_ingot"
+      }
+    },
+    "result": {
+      "item": "aetheria:aco_boots",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aco_ingot"
+      }
+    ]
+  }
+}

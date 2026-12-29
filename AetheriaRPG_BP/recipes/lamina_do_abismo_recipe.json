@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:lamina_do_abismo_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " U ",
+      " U ",
+      " S "
+    ],
+    "key": {
+      "U": {
+        "item": "aetheria:runeblade"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:lamina_do_abismo",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runeblade"
+      }
+    ]
+  }
+}

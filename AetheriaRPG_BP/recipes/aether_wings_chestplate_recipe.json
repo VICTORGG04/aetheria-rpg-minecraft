@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:aether_wings_chestplate_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "F F",
+      "EME",
+      "MMM"
+    ],
+    "key": {
+      "F": {
+        "item": "minecraft:feather"
+      },
+      "E": {
+        "item": "aetheria:aether_essence"
+      },
+      "M": {
+        "item": "aetheria:mithril_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aether_essence"
+      }
+    ],
+    "result": {
+      "item": "aetheria:aether_wings_chestplate",
+      "count": 1
+    }
+  }
+}

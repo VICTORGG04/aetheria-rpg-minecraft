@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:eclipse_archon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/eclipse_archon"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.eclipse_archon"
+      },
+      "animations": {
+        "idle": "animation.aetheria.eclipse_archon.idle",
+        "move": "animation.aetheria.eclipse_archon.move",
+        "attack": "animation.aetheria.eclipse_archon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "move": "query.modified_move_speed > 0.02"
+          },
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#1c1038",
+        "overlay_color": "#00f0ff"
+      }
+    }
+  }
+}

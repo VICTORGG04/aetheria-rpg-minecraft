@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "aetheria:ignis_shard",
+  "result": {
+    "id": "aetheria:ignis_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

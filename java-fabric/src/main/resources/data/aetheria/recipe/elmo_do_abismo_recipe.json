@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "R R"
+  ],
+  "key": {
+    "R": "aetheria:runestone_block"
+  },
+  "result": {
+    "id": "aetheria:elmo_do_abismo",
+    "count": 1
+  }
+}

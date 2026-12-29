@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N N",
+    "N N"
+  ],
+  "key": {
+    "N": "aetheria:aco_ingot"
+  },
+  "result": {
+    "id": "aetheria:aco_boots",
+    "count": 1
+  }
+}

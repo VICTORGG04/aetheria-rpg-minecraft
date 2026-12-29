@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "aetheria:aco_sword",
+    "aetheria:mithril_sword",
+    "aetheria:adamantita_sword",
+    "aetheria:ignis_greatsword",
+    "aetheria:celestial_blade",
+    "aetheria:runeblade",
+    "aetheria:lamina_do_abismo",
+    "aetheria:adaga_do_assassino",
+    "aetheria:punhal_carmesim",
+    "aetheria:assassino_1_arma",
+    "aetheria:assassino_2_arma",
+    "aetheria:assassino_3_arma",
+    "aetheria:vampiro_1_arma",
+    "aetheria:vampiro_2_arma",
+    "aetheria:vampiro_3_arma"
+  ]
+}

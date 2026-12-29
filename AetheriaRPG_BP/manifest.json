@@ -1,0 +1,64 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Aetheria RPG v4.0.1 — Comportamento",
+    "description": "Umbra Pyra Nether Remake, 4 Reinos BlockVolume, 4 Bosses 3D Não-Humanoides, Itens 3D 32x32 e Quick-Cast Nativo Mobile.",
+    "uuid": "2a46efd1-5389-427c-a5f3-c779d197c7fe",
+    "version": [
+      4,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "4ab0ad31-aa7f-4bcc-876d-9b61c8379094",
+      "version": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "269674e7-c599-4f83-9195-9c3b26b09fcb",
+      "version": [
+        4,
+        0,
+        1
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "55035282-ae61-4d40-9206-f6796c8be124",
+      "version": [
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Aetheria RPG"
+    ],
+    "product_type": "addon"
+  }
+}

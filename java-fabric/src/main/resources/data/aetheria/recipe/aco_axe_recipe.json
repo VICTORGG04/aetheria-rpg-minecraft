@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA",
+    "AS",
+    " S"
+  ],
+  "key": {
+    "A": "aetheria:aco_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:aco_axe",
+    "count": 1
+  }
+}

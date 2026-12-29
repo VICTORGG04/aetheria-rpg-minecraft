@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:celestial_blade_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " Z ",
+      "ZEZ",
+      " L "
+    ],
+    "key": {
+      "Z": {
+        "item": "aetheria:adamantita_ingot"
+      },
+      "E": {
+        "item": "aetheria:eclipse_sigil"
+      },
+      "L": {
+        "item": "aetheria:lamina_do_abismo"
+      }
+    },
+    "result": {
+      "item": "aetheria:celestial_blade",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:adamantita_ingot"
+      }
+    ]
+  }
+}

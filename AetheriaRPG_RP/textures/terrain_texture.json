@@ -1,0 +1,50 @@
+{
+  "resource_pack_name": "aetheria_rpg",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "mithril_ore": {
+      "textures": "textures/blocks/mithril_ore"
+    },
+    "mithril_block": {
+      "textures": "textures/blocks/mithril_block"
+    },
+    "runestone_block": {
+      "textures": "textures/blocks/runestone_block"
+    },
+    "aco_ore": {
+      "textures": "textures/blocks/aco_ore"
+    },
+    "ambar_ore": {
+      "textures": "textures/blocks/ambar_ore"
+    },
+    "adamantita_ore": {
+      "textures": "textures/blocks/adamantita_ore"
+    },
+    "pyra_obsidian": {
+      "textures": "textures/blocks/pyra_obsidian"
+    },
+    "ash_crust": {
+      "textures": "textures/blocks/ash_crust"
+    },
+    "soul_magma_crystal": {
+      "textures": "textures/blocks/soul_magma_crystal"
+    },
+    "ignis_ore": {
+      "textures": "textures/blocks/ignis_ore"
+    },
+    "aether_ore": {
+      "textures": "textures/blocks/aether_ore"
+    },
+    "aether_stone": {
+      "textures": "textures/blocks/aether_stone"
+    },
+    "aether_crystal_block": {
+      "textures": "textures/blocks/aether_crystal_block"
+    },
+    "portal_core_block": {
+      "textures": "textures/blocks/portal_core_block"
+    }
+  }
+}

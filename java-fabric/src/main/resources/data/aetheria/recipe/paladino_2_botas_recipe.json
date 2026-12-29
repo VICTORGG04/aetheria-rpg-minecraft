@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:paladino_1_botas",
+    "minecraft:gold_ingot",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:paladino_2_botas",
+    "count": 1
+  }
+}

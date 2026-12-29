@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RTR",
+    "TMT",
+    " S "
+  ],
+  "key": {
+    "R": "aetheria:runestone_block",
+    "T": "minecraft:stone",
+    "M": "aetheria:mithril_block",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:ancestral_totem",
+    "count": 1
+  }
+}

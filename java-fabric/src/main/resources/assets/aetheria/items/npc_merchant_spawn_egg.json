@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "aetheria:item/npc_merchant_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 8072590
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16766287
+      }
+    ]
+  }
+}

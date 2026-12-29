@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:mage_staff_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " A ",
+      " G ",
+      " G "
+    ],
+    "key": {
+      "A": {
+        "item": "aetheria:mithril_ingot"
+      },
+      "G": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:mage_staff",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:mithril_ingot"
+      }
+    ]
+  }
+}

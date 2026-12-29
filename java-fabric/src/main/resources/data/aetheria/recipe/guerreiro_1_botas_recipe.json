@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:flint",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:guerreiro_1_botas",
+    "count": 1
+  }
+}

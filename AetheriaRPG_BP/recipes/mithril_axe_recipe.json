@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:mithril_axe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AAA",
+      "AS ",
+      " S "
+    ],
+    "key": {
+      "A": {
+        "item": "aetheria:mithril_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:mithril_axe",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:mithril_ingot"
+      }
+    ]
+  }
+}

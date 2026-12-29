@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:mago_2_peitoral",
+    "minecraft:lapis_lazuli",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:mago_3_peitoral",
+    "count": 1
+  }
+}

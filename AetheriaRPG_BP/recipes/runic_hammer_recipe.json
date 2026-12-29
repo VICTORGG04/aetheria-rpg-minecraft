@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:runic_hammer_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ANA",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "A": {
+        "item": "aetheria:aco_ingot"
+      },
+      "N": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:runic_hammer",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:aco_ingot"
+      }
+    ]
+  }
+}

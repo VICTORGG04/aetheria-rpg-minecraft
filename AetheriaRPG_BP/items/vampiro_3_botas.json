@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:vampiro_3_botas",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "vampiro_3_botas"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Botas do Lorde Carmesim (Vampiro)"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 2200
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet",
+        "protection": 4
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_feet",
+        "value": 14
+      }
+    }
+  }
+}

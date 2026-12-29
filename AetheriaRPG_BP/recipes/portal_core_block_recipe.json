@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:portal_core_block_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ROR",
+      "OEO",
+      "ROR"
+    ],
+    "key": {
+      "R": {
+        "item": "aetheria:runestone_block"
+      },
+      "O": {
+        "item": "minecraft:obsidian"
+      },
+      "E": {
+        "item": "minecraft:ender_pearl"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aetheria:runestone_block"
+      }
+    ],
+    "result": {
+      "item": "aetheria:portal_core_block",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "aetheria:ignis_shard",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "ignis_shard"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Fragmento de Ignis"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

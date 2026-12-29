@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:soul_reaper",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/soul_reaper"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.soul_reaper"
+      },
+      "animations": {
+        "float": "animation.aetheria.soul_reaper.float",
+        "attack": "animation.aetheria.soul_reaper.attack"
+      },
+      "scripts": {
+        "animate": [
+          "float",
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#0d1b2a",
+        "overlay_color": "#38f3ff"
+      }
+    }
+  }
+}

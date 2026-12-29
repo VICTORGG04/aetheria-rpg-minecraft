@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F F",
+    "EME",
+    "MMM"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "E": "aetheria:aether_essence",
+    "M": "aetheria:mithril_ingot"
+  },
+  "result": {
+    "id": "aetheria:aether_wings_chestplate",
+    "count": 1
+  }
+}

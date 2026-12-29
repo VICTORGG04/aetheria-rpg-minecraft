@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:adamantita_axe_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AA",
+      "AS",
+      " S"
+    ],
+    "key": {
+      "A": {
+        "item": "aetheria:adamantita_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "aetheria:adamantita_axe",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "aetheria:adamantita_ingot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "aetheria:soul_magma_crystal",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "soul_magma_crystal",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 12
+      },
+      "minecraft:loot": "loot_tables/blocks/soul_magma_crystal.json",
+      "minecraft:light_emission": 13,
+      "minecraft:map_color": "#1ee6ff",
+      "minecraft:display_name": "tile.aetheria:soul_magma_crystal.name"
+    }
+  }
+}

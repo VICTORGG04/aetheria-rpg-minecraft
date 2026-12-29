@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:bruxo_2_calcas",
+    "minecraft:spider_eye",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:bruxo_3_calcas",
+    "count": 1
+  }
+}

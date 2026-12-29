@@ -1,0 +1,9 @@
+# Build/caches (gerados — não versionar)
+java-fabric/build/
+java-fabric/.gradle/
+.gradle/
+tools/__pycache__/
+__pycache__/
+*.log
+*.class
+.DS_Store

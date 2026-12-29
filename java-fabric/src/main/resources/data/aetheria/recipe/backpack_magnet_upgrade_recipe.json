@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R L",
+    "IEI",
+    " I "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "L": "minecraft:lapis_lazuli",
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "aetheria:backpack_magnet_upgrade",
+    "count": 1
+  }
+}

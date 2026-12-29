@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "aetheria:paladino_3_botas_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "aetheria:paladino_2_botas"
+      },
+      {
+        "item": "minecraft:gold_ingot"
+      },
+      {
+        "item": "aetheria:adamantita_ingot"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "aetheria:paladino_2_botas"
+      }
+    ],
+    "result": {
+      "item": "aetheria:paladino_3_botas",
+      "count": 1
+    }
+  }
+}

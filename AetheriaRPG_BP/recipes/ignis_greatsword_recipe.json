@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:ignis_greatsword_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " I ",
+      " I ",
+      " B "
+    ],
+    "key": {
+      "I": {
+        "item": "aetheria:ignis_ingot"
+      },
+      "B": {
+        "item": "minecraft:blaze_rod"
+      }
+    },
+    "unlock": [
+      {
+        "item": "aetheria:ignis_ingot"
+      }
+    ],
+    "result": {
+      "item": "aetheria:ignis_greatsword",
+      "count": 1
+    }
+  }
+}

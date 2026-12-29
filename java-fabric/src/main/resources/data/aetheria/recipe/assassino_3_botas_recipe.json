@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:assassino_2_botas",
+    "minecraft:string",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:assassino_3_botas",
+    "count": 1
+  }
+}

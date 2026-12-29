@@ -1,0 +1,101 @@
+plugins {
+    // Loom 1.17.21 = última release compatível com Gradle 9.6 (1.18+ exige 9.7, 1.19+ exige 9.8, 1.20+ exige 9.9)
+    id 'net.fabricmc.fabric-loom-remap' version '1.17.21'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // Integrações opcionais v4.3 (compileOnly — presentes em runtime quando o jogador instala os mods)
+    def externalModsDir = file("/home/ingrid-cavalcante/.minecraft/instances/AETHERIA_RPG/mods")
+    def compatCacheDir = layout.buildDirectory.dir("compat-jars").get().asFile
+    [
+        "player-animation-lib-fabric-2.0.5+1.21.4.jar",
+        "sodium-fabric-0.6.13+mc1.21.4.jar",
+        "ParticleEffects-1.4.0+1.21.4+fabric.jar",
+        "damagetint-3.7.4+1.21.4.jar",
+    ].each { jarName ->
+        def jarFile = new File(externalModsDir, jarName)
+        if (jarFile.exists()) {
+            // Alguns mods compilados com Loom > 1.17.21 (ex: damagetint com Loom 1.19.4)
+            // são rejeitados pelo guard de versão do Loom 1.17.21 no remap compileOnly.
+            // Criamos uma cópia em build/compat-jars com apenas Fabric-Loom-Version ajustado no MANIFEST.MF.
+            def useJar = jarFile
+            def needsClamp = false
+            new java.util.zip.ZipFile(jarFile).withCloseable { zf ->
+                def me = zf.getEntry("META-INF/MANIFEST.MF")
+                if (me != null) {
+                    def mf = zf.getInputStream(me).getText("UTF-8")
+                    def m = (mf =~ /Fabric-Loom-Version:\s*(\d+)\.(\d+)/)
+                    if (m.find() && (m.group(1).toInteger() > 1 || (m.group(1).toInteger() == 1 && m.group(2).toInteger() > 17))) {
+                        needsClamp = true
+                    }
+                }
+            }
+            if (needsClamp) {
+                compatCacheDir.mkdirs()
+                def clamped = new File(compatCacheDir, jarName)
+                if (!clamped.exists() || clamped.lastModified() < jarFile.lastModified()) {
+                    new java.util.zip.ZipFile(jarFile).withCloseable { zf ->
+                        new java.util.zip.ZipOutputStream(new FileOutputStream(clamped)).withCloseable { zos ->
+                            zf.entries().each { entry ->
+                                zos.putNextEntry(new java.util.zip.ZipEntry(entry.name))
+                                if (!entry.isDirectory()) {
+                                    if (entry.name == "META-INF/MANIFEST.MF") {
+                                        def mf = zf.getInputStream(entry).getText("UTF-8")
+                                            .replaceAll(/Fabric-Loom-Version:\s*\S+/, "Fabric-Loom-Version: 1.17.21")
+                                        zos.write(mf.getBytes("UTF-8"))
+                                    } else {
+                                        zf.getInputStream(entry).transferTo(zos)
+                                    }
+                                }
+                                zos.closeEntry()
+                            }
+                        }
+                    }
+                }
+                useJar = clamped
+            }
+            modCompileOnly files(useJar)
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = "UTF-8"
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.base.archivesName.get()}" }
+    }
+}

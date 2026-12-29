@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:arqueiro_1_botas",
+    "minecraft:feather",
+    "aetheria:mithril_ingot"
+  ],
+  "result": {
+    "id": "aetheria:arqueiro_2_botas",
+    "count": 1
+  }
+}

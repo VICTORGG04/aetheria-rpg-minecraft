@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:bardo_2_calcas",
+    "minecraft:copper_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:bardo_3_calcas",
+    "count": 1
+  }
+}

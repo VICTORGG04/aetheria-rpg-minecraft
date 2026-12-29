@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ANA",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "aetheria:aco_ingot",
+    "N": "minecraft:amethyst_shard",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:runic_hammer",
+    "count": 1
+  }
+}

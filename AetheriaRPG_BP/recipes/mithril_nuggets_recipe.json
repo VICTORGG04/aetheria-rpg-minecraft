@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aetheria:mithril_nuggets_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "M"
+    ],
+    "key": {
+      "M": {
+        "item": "aetheria:mithril_ingot"
+      }
+    },
+    "result": {
+      "item": "aetheria:mithril_nugget",
+      "count": 9
+    },
+    "unlock": [
+      {
+        "item": "aetheria:mithril_ingot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:gold_ingot",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "aetheria:paladino_1_botas",
+    "count": 1
+  }
+}

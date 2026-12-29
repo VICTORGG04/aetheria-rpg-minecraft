@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PB"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "B": "minecraft:book"
+  },
+  "result": {
+    "id": "aetheria:aetheria_guide",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ROR",
+    "OEO",
+    "ROR"
+  ],
+  "key": {
+    "R": "aetheria:runestone_block",
+    "O": "minecraft:obsidian",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "aetheria:portal_core_block",
+    "count": 1
+  }
+}

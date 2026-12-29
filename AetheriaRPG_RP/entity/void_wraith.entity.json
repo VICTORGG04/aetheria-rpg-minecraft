@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "aetheria:void_wraith",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/void_wraith"
+      },
+      "geometry": {
+        "default": "geometry.aetheria.void_wraith"
+      },
+      "animations": {
+        "walk": "animation.aetheria.walk",
+        "attack": "animation.aetheria.attack"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "walk": "query.modified_move_speed > 0.02"
+          },
+          {
+            "attack": "variable.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#170a29",
+        "overlay_color": "#ff4ce6"
+      }
+    }
+  }
+}

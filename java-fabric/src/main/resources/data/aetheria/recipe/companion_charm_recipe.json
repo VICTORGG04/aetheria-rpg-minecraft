@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GEG",
+    " N "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "minecraft:emerald",
+    "N": "aetheria:mithril_nugget"
+  },
+  "result": {
+    "id": "aetheria:companion_charm",
+    "count": 1
+  }
+}

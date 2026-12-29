@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "aetheria:item/npc_trainer_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1402304
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 9280165
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "aetheria:mago_2_botas",
+    "minecraft:lapis_lazuli",
+    "aetheria:adamantita_ingot"
+  ],
+  "result": {
+    "id": "aetheria:mago_3_botas",
+    "count": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "aetheria:ignis_overlord",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 650,
+        "max": 650
+      },
+      "minecraft:movement": {
+        "value": 0.26
+      },
+      "minecraft:collision_box": {
+        "width": 1.4,
+        "height": 2.6
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true,
+        "avoid_sun": false
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:type_family": {
+        "family": [
+          "boss",
+          "demon",
+          "monster",
+          "hostile"
+        ]
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:underwater_movement": {},
+      "minecraft:nameable": {},
+      "minecraft:behavior.float": {},
+      "minecraft:behavior.random_stroll": {
+        "priority": 4,
+        "speed_multiplier": 0.7
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 5,
+        "look_distance": 8.0
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 0
+      },
+      "minecraft:attack": {
+        "damage": 17
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "within_radius": 28,
+        "must_see": false,
+        "entity_types": [
+          {
+            "filters": {
+              "test": "is_family",
+              "subject": "other",
+              "value": "player"
+            },
+            "max_dist": 28
+          }
+        ]
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 2,
+        "speed_multiplier": 1.18,
+        "track_target": true,
+        "reach_multiplier": 1.45
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/aetheria_ignis_overlord.json"
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:knockback_resistance": {
+        "value": 0.9
+      },
+      "minecraft:boss": {
+        "name": "Ignaroth — Senhor das Cinzas",
+        "hud_range": 64,
+        "should_darken_sky": false
+      },
+      "minecraft:scale": {
+        "value": 1.5
+      }
+    }
+  }
+}

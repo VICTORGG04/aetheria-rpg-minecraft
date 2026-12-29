@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "NDN"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "N": "aetheria:mithril_nugget",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "aetheria:performance_charm",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " MS",
+    "M S",
+    " MS"
+  ],
+  "key": {
+    "M": "aetheria:mithril_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "aetheria:twilight_bow",
+    "count": 1
+  }
+}

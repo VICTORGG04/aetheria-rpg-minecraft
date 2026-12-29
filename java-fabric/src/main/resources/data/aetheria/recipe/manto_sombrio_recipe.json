@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": "aetheria:runestone_block"
+  },
+  "result": {
+    "id": "aetheria:manto_sombrio",
+    "count": 1
+  }
+}
